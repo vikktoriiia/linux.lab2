@@ -1,0 +1,4 @@
+/home/viktoria/calculator/build/CMakeFiles/rebuild_cache.dir
+/home/viktoria/calculator/build/CMakeFiles/app.dir
+/home/viktoria/calculator/build/CMakeFiles/edit_cache.dir
+/home/viktoria/calculator/build/CMakeFiles/calc.dir
